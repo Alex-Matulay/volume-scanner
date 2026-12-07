@@ -1,6 +1,5 @@
 symbol,date,avg_volume,last_volume,prev_volume,avg_volume_10d,rvol,open,close,pct_change,day_range_pct,range_vs_avg,buy_vol_pct,flow,vol_zscore,dollar_vol,direction,notes
 MIRA,2026-12-04 15:55,1572450,204910181,3549600,3044583,130.31,0.1885,0.1579,6.26,39.27,0.97,84.3,bought up,38.5,32355318,up,yfinance (consolidated)
-IZM,2026-12-04 15:55,86139,8518889,256969,91621,98.9,0.4245,0.5637,21.99,44.35,2.06,11.1,sold off,56.5,4802097,up,yfinance (consolidated)
 ABTS,2026-12-04 15:55,3644576,255728795,2058260,3661095,70.17,0.11,0.0824,-5.83,124.88,1.94,68.8,bought up,29.32,21072053,down,yfinance (consolidated)
 OFAL,2026-12-04 15:55,216729,12722970,7943,16319,58.7,2.31,2.21,15.71,33.48,1.48,88.4,bought up,32.52,28117764,up,yfinance (consolidated)
 VBIO,2026-12-04 15:55,171329,9178177,56639,143076,53.57,1.32,1.55,-27.74,20.65,1.32,96.2,bought up,36.03,14226173,down,yfinance (consolidated)
