@@ -1,5 +1,4 @@
 symbol,date,avg_volume,last_volume,prev_volume,avg_volume_10d,rvol,open,close,pct_change,day_range_pct,range_vs_avg,buy_vol_pct,flow,vol_zscore,dollar_vol,direction,notes
-MBIO,2026-12-08 15:55,52796,54777588,56620,63588,1037.52,0.305,0.258,0.31,34.34,2.92,7.3,sold off,743.04,14132616,up,yfinance (consolidated)
 CRE,2026-12-08 15:55,68946,29765521,10015,5811,431.72,3.58,3.34,40.92,20.96,4.34,11.6,sold off,114.78,99416837,up,yfinance (consolidated)
 DAIC,2026-12-08 15:55,110060,29045797,133215,90457,263.91,0.538,0.5372,12.38,61.41,3.12,62.1,bought up,441.17,15603401,up,yfinance (consolidated)
 FAMI,2026-12-08 15:55,2564725,621420791,8814287,2224874,242.3,0.0972,0.3832,280.91,119.7,39.98,58.8,mixed,121.39,238128440,up,yfinance (consolidated)
