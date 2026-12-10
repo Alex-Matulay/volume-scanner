@@ -1,7 +1,6 @@
 symbol,date,avg_volume,last_volume,prev_volume,avg_volume_10d,rvol,open,close,pct_change,day_range_pct,range_vs_avg,buy_vol_pct,flow,vol_zscore,dollar_vol,direction,notes
 JTAI,2026-12-09 15:55,51199,40979478,110441,49750,800.38,0.6289,0.5099,3.68,48.91,2.96,82.6,bought up,1740.06,20895434,up,yfinance (consolidated)
 RKTO,2026-12-09 15:55,270843,24509026,551506,274856,90.49,0.33,0.326,17.01,21.38,2.03,22.4,sold off,156.82,7989942,up,yfinance (consolidated)
-IVA,2026-12-09 15:55,4359613,257255980,4012855,5651087,59.01,0.5089,0.5156,-82.64,29.69,0.57,40.9,mixed,93.42,132641189,down,yfinance (consolidated)
 AIRE,2026-12-09 15:55,153104,6514976,180261,135389,42.55,0.344,0.2339,-26.92,73.89,3.45,17.0,sold off,68.7,1523527,down,yfinance (consolidated)
 AZUL,2026-12-09 15:55,260024,8708449,20898,103468,33.49,3.77,3.99,5.56,7.52,0.83,1.2,sold off,25.96,34746711,up,yfinance (consolidated)
 NUS,2026-12-09 15:55,567995,16446377,503239,575215,28.96,5.115,5.15,42.46,3.3,0.89,53.2,mixed,73.49,84698843,up,yfinance (consolidated)
