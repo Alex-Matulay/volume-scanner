@@ -1,5 +1,4 @@
 symbol,date,avg_volume,last_volume,prev_volume,avg_volume_10d,rvol,open,close,pct_change,day_range_pct,range_vs_avg,buy_vol_pct,flow,vol_zscore,dollar_vol,direction,notes
-BDRX,2026-12-18 15:55,256790,43431867,323260,144793,169.13,1.645,2.32,140.86,62.07,4.13,68.6,bought up,55.28,100761928,up,yfinance (consolidated)
 RDHL,2026-12-18 15:55,2971186,59457908,1771309,5787352,20.01,0.45,0.3598,-7.47,35.91,1.65,87.2,bought up,5.43,21392895,down,yfinance (consolidated)
 CGTL,2026-12-18 15:55,635409,12285949,82841,1264912,19.34,1.915,2.045,36.33,30.69,1.58,25.3,sold off,4.23,25124766,up,yfinance (consolidated)
 ELDN,2026-12-18 15:55,832932,15642331,595849,795844,18.78,1.29,1.405,-15.11,14.95,1.5,54.2,mixed,41.37,21977474,down,yfinance (consolidated)
